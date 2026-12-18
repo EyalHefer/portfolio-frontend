@@ -1,7 +1,8 @@
 import HeroSection from './components/HeroSection';
 import AboutSection from './components/AboutSection'; // ייבוא הרכיב החדש
 import ProjectsSection from './components/ProjectsSection';
-import ContactSection from './components/ContactSection'; 
+import ContributionsSection from './components/ContributionsSection';
+import ContactSection from './components/ContactSection';
 
 function App() {
   return (
@@ -9,6 +10,7 @@ function App() {
       <HeroSection />
       <AboutSection /> {/* הצגת אזור האודות */}
       <ProjectsSection />
+      <ContributionsSection />
       <ContactSection />
     </div>
   )
